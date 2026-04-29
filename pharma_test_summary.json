@@ -1,0 +1,34 @@
+[
+  {
+    "TestName": "Appearance",
+    "TestType": "Qualitative"
+  },
+  {
+    "TestName": "Identification by IR",
+    "TestType": "Qualitative"
+  },
+  {
+    "TestName": "Water content by KF, %w/w",
+    "TestType": "Quantitative"
+  },
+  {
+    "TestName": "Loss on drying at 105±2°C, %w/w",
+    "TestType": "Quantitative"
+  },
+  {
+    "TestName": "Sulfated ash, %w/w",
+    "TestType": "Multi-Quantitative"
+  },
+  {
+    "TestName": "Organic impurities by HPLC, %w/w",
+    "TestType": "Quantitative"
+  },
+  {
+    "TestName": "Potency, %w/w",
+    "TestType": "Quantitative"
+  },
+  {
+    "TestName": "Loss on drying by TGA, %w/w",
+    "TestType": "Quantitative"
+  }
+]

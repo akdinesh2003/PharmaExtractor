@@ -1,0 +1,84 @@
+{
+  "Tests": [
+    {
+      "TestName": "Appearance",
+      "WSTypes": [
+        {
+          "Type": "section",
+          "SecName": "Procedure",
+          "Procedure": "<p><strong>Procedure</strong></p><p>Taken about {[{LIMS_EDAP}]} g (1) of the sample in a cleaned dry petridish and recorded the</p>"
+        }
+      ]
+    },
+    {
+      "TestName": "Identification by IR",
+      "WSTypes": [
+        {
+          "Type": "section",
+          "SecName": "Main Procedure",
+          "Procedure": "<p><strong>Main Procedure</strong></p><p>correspond to those in the reference spectrum.)</p>"
+        },
+        {
+          "Type": "section",
+          "SecName": "Preparation of standard",
+          "Procedure": "<p><strong>Preparation of standard</strong></p><p>Weighed about {[{LIMS_EDAP}]} mg (1– 2) of the standard and mixed with {[{LIMS_EDAP}]} mg<br>(300 – 400) of KBr. Prepared the pellet and recorded IR spectrum of the same. (Range: 4000 cm-1 to<br>600 cm-1)</p>"
+        },
+        {
+          "Type": "section",
+          "SecName": "Preparation of sample",
+          "Procedure": "<p><strong>Preparation of sample</strong></p><p>Weighed about {[{LIMS_EDAP}]} mg (1 – 2) of the test sample and mixed with {[{LIMS_EDAP}]} mg<br>(300 – 400) of KBr. Prepared the pellet and recorded IR spectrum of the same. Compared IR spectrum</p>"
+        }
+      ]
+    },
+    {
+      "TestName": "Water content by KF, % w/w",
+      "WSTypes": [
+        {
+          "Type": "section",
+          "SecName": "Methanol B.No: Make: Use before",
+          "Procedure": "<p><strong>Methanol B.No: Make: Use before</strong></p><p>K.F. Reagent B.No: Make: Use before:<br>Water equivalence factor of K.F. Reagent = mg/mL</p>"
+        },
+        {
+          "Type": "section",
+          "SecName": "Trial-1",
+          "Procedure": "<p><strong>Trial-1</strong></p><p>Volume of dried Methanol added = {[{LIMS_EWS}]} mL (40)<br>Weight of sample taken = {[{LIMS_EDAP}]} g (3.0)<br>Volume of K.F.R. solution consumed = {[{LIMS_EWS}]} mL</p>"
+        },
+        {
+          "Type": "section",
+          "SecName": "Trial-2",
+          "Procedure": "<p><strong>Trial-2</strong></p><p>Volume of dried Methanol added = {[{LIMS_EWS}]} mL (40)<br>Weight of sample taken = {[{LIMS_EDAP}]} g (3.0)<br>Volume of K.F.R. solution consumed = {[{LIMS_EWS}]} mL</p>"
+        },
+        {
+          "Type": "section",
+          "SecName": "Calculation",
+          "Procedure": "<p><strong>Calculation</strong></p><p>(TV * Factor * 100) / (1000 * Weight of the sample (g))</p>"
+        }
+      ]
+    },
+    {
+      "TestName": "Loss on drying, %w/w",
+      "WSTypes": [
+        {
+          "Type": "section",
+          "SecName": "Main Procedure",
+          "Procedure": "<p><strong>Main Procedure</strong></p><p>Oven ID.No. : QC/EQP/<br>Desiccator ID.No. : QC/EQP/<br>Weight of the empty weighing bottle with lid (W1 ), g :<br>Weight of the weighing bottle with lid + sample (W ), g :<br>2<br>Weight of the sample taken (W - W ), g :<br>2 1<br>After {[{LIMS_EWS}]} hr’s (2) drying at {[{LIMS_EWS}]} °C (105)<br>Weight of the weighing bottle with lid +Dried sample (W ), g:<br>3</p>"
+        },
+        {
+          "Type": "section",
+          "SecName": "Calculation",
+          "Procedure": "<p><strong>Calculation</strong></p><p>Loss on drying (% w/w) = ((W2 - W3) * 100) / (W2 - W1)</p>"
+        }
+      ]
+    },
+    {
+      "TestName": "Sulfated ash, %w/w",
+      "WSTypes": [
+        {
+          "Type": "section",
+          "SecName": "5.Sulfated ash, %w/w",
+          "Procedure": "<p><strong>5.Sulfated ash, %w/w</strong></p><p>Muffle furnace ID. No : QC/EQP/<br>Desiccator ID. No : QC/EQP<br>Weight of empty crucible (After heated redness and cooled) (W1 ) =<br>Weight of crucible + sample (W ) =<br>2<br>Weight of sample (W - W ) =<br>2 1<br>After ignited at 600+ 50ºC (Up to carbon is consumed)<br>Weight of the crucible +residue (W ) =<br>3</p>"
+        }
+      ]
+    }
+  ]
+}

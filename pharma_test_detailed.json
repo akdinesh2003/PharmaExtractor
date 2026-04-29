@@ -1,0 +1,353 @@
+[
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Appearance",
+        "Test Type": "Qualitative",
+        "Method No": "BI D.No. AP-4640 1.0",
+        "Number of Variables": 2,
+        "Variables": [
+          {
+            "Quality Label": "Quality:1",
+            "Description": "Appearance recorded against white background",
+            "Pass Status": "Pass"
+          },
+          {
+            "Quality Label": "Quality:2",
+            "Description": "Does not comply",
+            "Pass Status": "Fail"
+          }
+        ],
+        "Pass Limit Description": null,
+        "Formulas": [],
+        "Formula": null
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Identification by IR",
+        "Test Type": "Qualitative",
+        "Method No": "BI D.No. AP-4641 2.0",
+        "Number of Variables": 2,
+        "Variables": [
+          {
+            "Quality Label": "Quality:1",
+            "Description": "IR spectrum of the test sample matches the IR spectrum of the in-house reference spectrum within the range 4000 cm-1 to 600 cm-1",
+            "Pass Status": "Pass"
+          },
+          {
+            "Quality Label": "Quality:2",
+            "Description": "Does not comply",
+            "Pass Status": "Fail"
+          }
+        ],
+        "Pass Limit Description": "IR spectrum matches reference spectrum within acceptable differences in the range 4000 cm-1 to 600 cm-1",
+        "Formulas": [],
+        "Formula": null
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Water content by KF, %w/w",
+        "Test Type": "Quantitative",
+        "Method No": null,
+        "Number of Variables": 2,
+        "Variables": [
+          {
+            "S.No": 1,
+            "Variable Name": "the number of mL of Karl Fischer reagent required for substance.",
+            "Symbol": "TV",
+            "UOM": null
+          },
+          {
+            "S.No": 2,
+            "Variable Name": "the number of mL of Karl Fischer reagent required per gm of water",
+            "Symbol": "Factor",
+            "UOM": null
+          }
+        ],
+        "Formulas": [
+          {
+            "Label": "Main formula",
+            "Formula": "((TV * Factor * 100) / (1000 * Weight of the sample (g)))"
+          }
+        ],
+        "UOM": "%w/w",
+        "No. Of Decimals": 2,
+        "Pass Limits": null,
+        "Pass Limit Description": null,
+        "Formula": "((TV * Factor * 100) / (1000 * Weight of the sample (g)))"
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Loss on drying at 105±2°C, %w/w",
+        "Test Type": "Quantitative",
+        "Method No": null,
+        "Number of Variables": 3,
+        "Variables": [
+          {
+            "S.No": 1,
+            "Variable Name": "Weight of the empty bottle, in g1",
+            "Symbol": "W1",
+            "UOM": "g"
+          },
+          {
+            "S.No": 2,
+            "Variable Name": "W2",
+            "Symbol": "W2",
+            "UOM": null
+          },
+          {
+            "S.No": 3,
+            "Variable Name": "W3",
+            "Symbol": "W3",
+            "UOM": null
+          }
+        ],
+        "Formulas": [
+          {
+            "Label": "Main formula",
+            "Formula": "((W2 - W3) * 100) / (W2 - W1)"
+          }
+        ],
+        "UOM": "%w/w",
+        "No. Of Decimals": 2,
+        "Pass Limits": null,
+        "Pass Limit Description": null,
+        "Formula": "((W2 - W3) * 100) / (W2 - W1)"
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Sulfated ash, %w/w",
+        "Test Type": "Multi-Quantitative",
+        "Method No": null,
+        "Number of Variables": 5,
+        "Variables": [
+          {
+            "S.No": 1,
+            "Variable Name": "Weight of the crucible, in g1",
+            "Symbol": "W",
+            "UOM": "g"
+          },
+          {
+            "S.No": 2,
+            "Variable Name": "Weight of the crucible + substance before ignition, in g2",
+            "Symbol": "W2",
+            "UOM": "g"
+          },
+          {
+            "S.No": 3,
+            "Variable Name": "Weight of the crucible + residue after ignition, in g3",
+            "Symbol": "W3",
+            "UOM": "g"
+          },
+          {
+            "S.No": 4,
+            "Variable Name": "Weight of the crucible + residue after ignition, up to constant weight (g).",
+            "Symbol": "W4",
+            "UOM": "g"
+          },
+          {
+            "S.No": 5,
+            "Variable Name": "W1",
+            "Symbol": "W1",
+            "UOM": null
+          }
+        ],
+        "Formulas": [
+          {
+            "Label": "Residue on ignition",
+            "Formula": "((W3 - W1) * 100) / (W2 - W1)"
+          },
+          {
+            "Label": "For constant weight",
+            "Formula": "((W4 - W1) * 100) / (W2 - W1)"
+          }
+        ],
+        "UOM": "%w/w",
+        "No. Of Decimals": 2,
+        "Pass Limits": null,
+        "Pass Limit Description": null,
+        "Formula": "((W3 - W1) * 100) / (W2 - W1)"
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Organic impurities by HPLC, %w/w",
+        "Test Type": "Quantitative",
+        "Method No": null,
+        "Number of Variables": 6,
+        "Variables": [
+          {
+            "S.No": 1,
+            "Variable Name": "Peak area of the impurity in the chromatogram of the test solution",
+            "Symbol": "A",
+            "UOM": null
+          },
+          {
+            "S.No": 2,
+            "Variable Name": "Peak area correction factor for the impurity",
+            "Symbol": "F",
+            "UOM": null
+          },
+          {
+            "S.No": 3,
+            "Variable Name": "Weight of test sample in mg",
+            "Symbol": "m",
+            "UOM": "mg"
+          },
+          {
+            "S.No": 4,
+            "Variable Name": "Peak area of BI 10773 Fluoride (6680) in the chromatogram of the 0.5% standard Ref solution",
+            "Symbol": "ARef",
+            "UOM": null
+          },
+          {
+            "S.No": 5,
+            "Variable Name": "Potency of the reference substance in %",
+            "Symbol": "P",
+            "UOM": "%"
+          },
+          {
+            "S.No": 6,
+            "Variable Name": "mRef",
+            "Symbol": "mRef",
+            "UOM": null
+          }
+        ],
+        "Formulas": [
+          {
+            "Label": "Main formula",
+            "Formula": "((A * F * 0.5% * mRef * P) / (m * ARef * 100%))"
+          }
+        ],
+        "UOM": "%w/w",
+        "No. Of Decimals": 2,
+        "Pass Limits": null,
+        "Pass Limit Description": null,
+        "Formula": "((A * F * 0.5% * mRef * P) / (m * ARef * 100%))"
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Potency, %w/w",
+        "Test Type": "Quantitative",
+        "Method No": null,
+        "Number of Variables": 0,
+        "Variables": [],
+        "Formulas": [
+          {
+            "Label": "Main formula",
+            "Formula": "100 - [(% of sum of organic impurities + LOD + Sulfated ash)]"
+          }
+        ],
+        "UOM": "%w/w",
+        "No. Of Decimals": 2,
+        "Pass Limits": null,
+        "Pass Limit Description": null,
+        "Formula": "100 - [(% of sum of organic impurities + LOD + Sulfated ash)]"
+      }
+    ]
+  },
+  {
+    "ProductTypeDetails": {
+      "Product": "(2-Chloro-5-iodophenyl)(4-fluorophenyl) methanone",
+      "ProductCode": "6680",
+      "MaterialType": "API"
+    },
+    "tests": [
+      {
+        "Test Name": "Loss on drying by TGA, %w/w",
+        "Test Type": "Quantitative",
+        "Method No": null,
+        "Number of Variables": 4,
+        "Variables": [
+          {
+            "S.No": 1,
+            "Variable Name": "Weight of the empty bottle, in g1",
+            "Symbol": "W",
+            "UOM": "g"
+          },
+          {
+            "S.No": 2,
+            "Variable Name": "Weight of the empty bottle + sample before drying, in g2",
+            "Symbol": "W2",
+            "UOM": "g"
+          },
+          {
+            "S.No": 3,
+            "Variable Name": "Weight of the empty bottle + sample after drying, in g",
+            "Symbol": "W3",
+            "UOM": "g"
+          },
+          {
+            "S.No": 4,
+            "Variable Name": "W1",
+            "Symbol": "W1",
+            "UOM": null
+          }
+        ],
+        "Formulas": [
+          {
+            "Label": "Main formula",
+            "Formula": "((W2 - W3) * 100) / (W2 - W1)"
+          }
+        ],
+        "UOM": "%w/w",
+        "No. Of Decimals": 2,
+        "Pass Limits": null,
+        "Pass Limit Description": null,
+        "Formula": "((W2 - W3) * 100) / (W2 - W1)"
+      }
+    ]
+  }
+]
